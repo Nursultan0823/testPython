@@ -1,0 +1,42 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.egg-info/
+*.egg
+*.log
+*.tmp
+
+# === Виртуальные окружения ===
+venv/
+env/
+.venv/
+
+# === Системные файлы ===
+.DS_Store
+Thumbs.db
+
+# === Настройки IDE ===
+.vscode/
+.idea/
+
+# === Видео и изображения ===
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# === JSON-файлы с зонами (если они не должны в репозиторий) ===
+restricted_zones.json
+
+# === Временные файлы ===
+*.bak
+*.swp
+*.swo
+*.old
