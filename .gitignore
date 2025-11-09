@@ -23,7 +23,7 @@ Thumbs.db
 *.jpeg
 *.png
 *.pt
-restricted_zones.json
+
 *.bak
 *.swp
 *.swo
